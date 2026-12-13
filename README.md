@@ -49,6 +49,3 @@ GitHub Pages. If it builds there, it's reproducible.
 - Text and layout: `src/index.template.html`
 - A new deck: drop the PDF in `content/decks/`, add it to `DECKS` in `build.py`,
   and copy one of the existing carousel blocks in the template.
-
-Group projects (StepAhead, News Headline Categorization, Skincare Recommendation,
-Spotify, Household Size) were made with teammates; their names are on the slides.
