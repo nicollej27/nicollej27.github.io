@@ -1,0 +1,9 @@
+# agents.txt (draft-car-agents-txt-wellknown-00)
+Spec-Version: 1.0
+Site-Name: mekar. — Nicolle Jacquelyn's portfolio
+Site-URL: https://nicollej27.github.io
+Site-Description: Portfolio of a UCLA Statistics & Data Science student: projects in data science, machine learning, data engineering, analytics and entrepreneurship. Static site; a plain-language summary is at /llms.txt.
+Site-Contact: nicolle.jacquelyn@gmail.com
+
+Allow: /*
+Agent: *

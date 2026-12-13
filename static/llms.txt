@@ -1,0 +1,16 @@
+# Nicolle Jacquelyn
+
+> Statistics & Data Science student at UCLA (B.S., expected June 2027), working somewhere between business analytics, data science, data engineering, machine learning and entrepreneurship. This is her portfolio, "mekar." — a small digital garden.
+
+## Sections
+- [About](https://nicollej27.github.io/#about): who Nicolle is and what she cares about
+- [Experience](https://nicollej27.github.io/#experience): internships and roles (Henan Asset Management, UCLA, The Pacific Bridge Companies, Shoreline College)
+- [Projects](https://nicollej27.github.io/#projects): StepAhead, Spotify popularity, news headline categorization, skincare recommendation, household size prediction, GeoSchool
+- [Experiments](https://nicollej27.github.io/#experiments): Kistractions
+- [Contact](https://nicollej27.github.io/#contact): email, GitHub, LinkedIn, resume
+
+## Links
+- [Resume (PDF)](https://nicollej27.github.io/assets/NicolleJacquelyn_resume.pdf)
+- [GitHub](https://github.com/nicollej27)
+- [LinkedIn](https://linkedin.com/in/njacquelyn)
+- [GeoSchool project site](https://geoschool.humspace.ucla.edu/)

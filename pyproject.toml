@@ -1,0 +1,12 @@
+[project]
+name = "mekar"
+version = "1.0.0"
+description = "Nicolle Jacquelyn's portfolio — a reproducible ASCII lotus digital garden"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow==11.3.0",
+    "pymupdf==1.26.3",
+]
+
+[tool.uv]
+package = false
